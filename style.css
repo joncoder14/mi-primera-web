@@ -1,0 +1,130 @@
+body {
+  margin: 0;
+  background-image: url(imagenes/fondo.png);
+  /* background-color: beige; */
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  height: max-content;
+  background-color: grey;
+}
+
+*::after,
+::before {
+  margin: 0;
+  box-sizing: border-box;
+}
+
+h1 {
+  color: white;
+}
+
+section {
+  margin: 0;
+}
+.container {
+  display: flex;
+  flex-direction: row;
+  flex-wrap: wrap;
+  border: black solid thin;
+  max-width: 40rem;
+
+  height: auto;
+  justify-content: space-evenly;
+  margin: 0 auto;
+
+  background-color: grey;
+
+  border-radius: 1rem;
+  gap: 1rem;
+  color: rgb(0, 0, 0);
+}
+
+header {
+  background-color: rgb(77, 71, 71);
+  margin: 0.5rem 0;
+  text-align: center;
+  position: sticky;
+  top: 0;
+}
+.card {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  flex: 1 1 250px;
+  border: black solid thin;
+  max-width: 30%;
+  gap: 1rem;
+  background-color: gray;
+  border-radius: 1rem;
+  transition:
+    transform 0.3s ease,
+    box-shadow 0.3s ease;
+}
+.card:hover {
+  transform: scale (2.2);
+  box-shadow: 0 10px 25px rgb(0, 0, 0);
+}
+
+.card p {
+  font-family: italic;
+  text-align: center;
+}
+
+img {
+  max-width: 100%;
+  border-radius: 1rem;
+}
+
+footer {
+  background-color: rgb(97, 97, 106);
+  opacity: 0.9;
+  text-align: center;
+}
+
+.body {
+  display: flex;
+  flex-direction: row;
+}
+
+.loyout {
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-start;
+  max-width: 10rem;
+}
+
+.asidebar {
+  background-color: white;
+
+  width: max-content;
+  border-radius: 1rem;
+  padding: 2rem 1rem;
+}
+
+.sidebar_list {
+  list-style: none;
+  padding: 0;
+  max-height: 30rem;
+  display: flex;
+  flex-direction: column;
+  gap: 0.4rem;
+}
+
+.links {
+  text-decoration: none;
+  color: black;
+}
+
+
+
+.sidebar_element {
+  display: grid;
+  align-items: center;
+  padding-left: 0.5rem;
+  grid-template-columns: 40px 1fr;
+}
+
+.sidebar_element:hover {
+  background-color: gray;
+}

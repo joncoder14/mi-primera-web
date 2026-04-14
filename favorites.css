@@ -1,0 +1,129 @@
+h1 {
+  background-color: rgb(94, 1, 1);
+  color: white;
+  text-align: center;
+  margin: 0;
+  height: 4rem;
+  padding-top: 3rem;
+  padding-bottom: 1rem;
+}
+
+body {
+  margin: 0;
+  background-color: black;
+  background-image: url(imagenes/fondo_favorites.png);
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+}
+
+section {
+  background-image: url(imagenes/fondo_favorites.png);
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  height: 70vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.carousel {
+  display: flex;
+  border: black solid thin;
+  width: 90%;
+  height: 30vh;
+  overflow: auto;
+}
+
+.carousel::-webkit-scrollbar {
+  display: none;
+}
+
+.group :first-child {
+  background-image: url(imagenes/aot.png);
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+}
+
+.group :nth-child(2) {
+  background-image: url(imagenes/DeathNote.png);
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+}
+.group :nth-child(3) {
+  background-image: url(imagenes/DragonBall.png);
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+}
+.group :nth-child(4) {
+  background-image: url(imagenes/vinland.png);
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+}
+.group :nth-child(5) {
+  background-image: url(carousel/baki.png);
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+}
+.group :nth-child(6) {
+  background-image: url(carousel/hajime.png);
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+}
+.group :nth-child(7) {
+  background-image: url(carousel/naruto.png);
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+}
+
+.group :last-child {
+  background-image: url(carousel/one_piece.png);
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+}
+
+.target {
+  flex: 0 0 10rem;
+  border: black solid 1px;
+  border-radius: 0.3rem;
+}
+
+.group {
+  display: flex;
+  gap: 0.5rem;
+  animation: spin 10s infinite linear;
+  padding-right: 0.5rem;
+}
+
+@keyframes spin {
+  from {
+    translate: 0;
+  }
+  to {
+    translate: -100%;
+  }
+}
+
+footer {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+footer a {
+  color: rgb(255, 255, 255);
+  text-decoration: none;
+
+  border: rgb(36, 4, 4) solid thin;
+  background-color: rgb(109, 4, 4);
+  border-radius: 0.3rem;
+}
